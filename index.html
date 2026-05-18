@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#fff7e8" />
+    <meta
+      name="description"
+      content="2 分钟测出你的生活小店人格：像 MBTI 一样好玩，但更轻松。"
+    />
+    <title>人生小店人格测试</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero screen is-active" id="start-screen" aria-labelledby="hero-title">
+        <div class="shop-window" aria-hidden="true">
+          <div class="awning"></div>
+          <div class="window-grid">
+            <span class="jar jar-mint"></span>
+            <span class="jar jar-coral"></span>
+            <span class="jar jar-ink"></span>
+            <span class="lamp"></span>
+          </div>
+          <div class="door"></div>
+        </div>
+
+        <div class="title-block">
+          <p class="kicker">2 分钟轻测试</p>
+          <h1 id="hero-title">人生小店人格测试</h1>
+          <p class="subtitle">
+            如果你的生活是一间小店，你会怎么开门、招呼客人、处理突发订单？
+          </p>
+        </div>
+
+        <div class="quick-stats" aria-label="测试信息">
+          <span>10 题</span>
+          <span>无对错</span>
+          <span>出结果卡</span>
+        </div>
+
+        <button class="primary-button" id="start-button" type="button">开始营业</button>
+      </section>
+
+      <section class="quiz screen" id="quiz-screen" aria-live="polite">
+        <header class="quiz-header">
+          <button class="icon-button" id="back-button" type="button" aria-label="上一题">
+            <span aria-hidden="true">‹</span>
+          </button>
+          <div class="progress-wrap" aria-label="答题进度">
+            <div class="progress-label">
+              <span id="step-label">第 1 题</span>
+              <span id="percent-label">10%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-bar" id="progress-bar"></div>
+            </div>
+          </div>
+        </header>
+
+        <article class="question-card">
+          <p class="scenario" id="scenario"></p>
+          <h2 id="question-title"></h2>
+          <div class="answers" id="answers"></div>
+        </article>
+      </section>
+
+      <section class="result screen" id="result-screen" aria-labelledby="result-title">
+        <div class="result-card" id="result-card">
+          <p class="result-type" id="result-type"></p>
+          <h2 id="result-title"></h2>
+          <p class="result-line" id="result-line"></p>
+
+          <div class="badge-row" id="badge-row"></div>
+
+          <div class="result-section">
+            <h3>你的开店风格</h3>
+            <p id="result-detail"></p>
+          </div>
+
+          <div class="result-section">
+            <h3>隐藏技能</h3>
+            <p id="result-skill"></p>
+          </div>
+        </div>
+
+        <div class="result-actions">
+          <button class="primary-button" id="share-button" type="button">复制结果</button>
+          <button class="ghost-button" id="restart-button" type="button">重新测试</button>
+        </div>
+        <p class="toast" id="toast" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
