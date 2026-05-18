@@ -6,40 +6,43 @@
     <meta name="theme-color" content="#fff7e8" />
     <meta
       name="description"
-      content="2 分钟测出你的生活小店人格：像 MBTI 一样好玩，但更轻松。"
+      content="2 分钟测出你的打工人精神工牌：卷王、摆烂、社恐、内耗还是气氛组。"
     />
-    <title>人生小店人格测试</title>
+    <title>打工人精神工牌测试</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <main class="app-shell">
       <section class="hero screen is-active" id="start-screen" aria-labelledby="hero-title">
-        <div class="shop-window" aria-hidden="true">
-          <div class="awning"></div>
-          <div class="window-grid">
-            <span class="jar jar-mint"></span>
-            <span class="jar jar-coral"></span>
-            <span class="jar jar-ink"></span>
-            <span class="lamp"></span>
+        <div class="work-badge" aria-hidden="true">
+          <div class="badge-clip"></div>
+          <div class="badge-card">
+            <span class="avatar-dot"></span>
+            <span class="badge-line badge-line-long"></span>
+            <span class="badge-line"></span>
+            <div class="badge-tags">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
           </div>
-          <div class="door"></div>
         </div>
 
         <div class="title-block">
-          <p class="kicker">2 分钟轻测试</p>
-          <h1 id="hero-title">人生小店人格测试</h1>
+          <p class="kicker">职场梗版人格测试</p>
+          <h1 id="hero-title">打工人精神工牌测试</h1>
           <p class="subtitle">
-            如果你的生活是一间小店，你会怎么开门、招呼客人、处理突发订单？
+            15 个高频打工场景，测测你到底是卷王显眼包、躺平战士，还是矛盾内耗型选手。
           </p>
         </div>
 
         <div class="quick-stats" aria-label="测试信息">
-          <span>10 题</span>
-          <span>无对错</span>
-          <span>出结果卡</span>
+          <span>15 题</span>
+          <span>可切换</span>
+          <span>出工牌</span>
         </div>
 
-        <button class="primary-button" id="start-button" type="button">开始营业</button>
+        <button class="primary-button" id="start-button" type="button">开始打卡</button>
       </section>
 
       <section class="quiz screen" id="quiz-screen" aria-live="polite">
@@ -50,7 +53,7 @@
           <div class="progress-wrap" aria-label="答题进度">
             <div class="progress-label">
               <span id="step-label">第 1 题</span>
-              <span id="percent-label">10%</span>
+              <span id="percent-label">7%</span>
             </div>
             <div class="progress-track">
               <div class="progress-bar" id="progress-bar"></div>
@@ -62,11 +65,15 @@
           <p class="scenario" id="scenario"></p>
           <h2 id="question-title"></h2>
           <div class="answers" id="answers"></div>
+          <button class="primary-button next-button" id="next-button" type="button" disabled>
+            下一题
+          </button>
         </article>
       </section>
 
       <section class="result screen" id="result-screen" aria-labelledby="result-title">
         <div class="result-card" id="result-card">
+          <p class="answer-seal" id="answer-seal" aria-label="工牌序列号"></p>
           <p class="result-type" id="result-type"></p>
           <h2 id="result-title"></h2>
           <p class="result-line" id="result-line"></p>
@@ -74,12 +81,12 @@
           <div class="badge-row" id="badge-row"></div>
 
           <div class="result-section">
-            <h3>你的开店风格</h3>
+            <h3>职场人格解读</h3>
             <p id="result-detail"></p>
           </div>
 
           <div class="result-section">
-            <h3>隐藏技能</h3>
+            <h3>今日精神状态</h3>
             <p id="result-skill"></p>
           </div>
         </div>
